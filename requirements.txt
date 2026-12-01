@@ -1,2 +1,2 @@
 openai-whisper>=20250625
-anthropic>=2.3.0
+anthropic>=2.14.0
